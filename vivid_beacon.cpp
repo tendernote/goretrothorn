@@ -1,0 +1,76 @@
+#include "vivid_beacon.h"
+
+namespace vivid_beacon {
+
+void solve_extended_euclid() {
+    long long a = 240, b = 46;
+    long long old_r = a, r = b;
+    long long old_s = 1, s = 0;
+    long long old_t = 0, t = 1;
+    while (r != 0) {
+        long long quotient = old_r / r;
+        long long tmp = old_r - quotient * r; old_r = r; r = tmp;
+        tmp = old_s - quotient * s; old_s = s; s = tmp;
+        tmp = old_t - quotient * t; old_t = t; t = tmp;
+    }
+    bool bezout = (a * old_s + b * old_t == old_r);
+    (void)bezout;
+}
+
+void k_largest_min_heap() {
+    std::vector<int> nums = {12, 3, 45, 7, 29, 18, 33, 2, 41, 25};
+    const std::size_t k = 4;
+    std::vector<int> heap;
+    for (int x : nums) {
+        if (heap.size() < k) {
+            heap.push_back(x);
+            for (std::size_t i = heap.size() - 1; i > 0 && heap[(i - 1) / 2] > heap[i]; i = (i - 1) / 2)
+                std::swap(heap[i], heap[(i - 1) / 2]);
+        } else if (x > heap[0]) {
+            heap[0] = x;
+            for (std::size_t root = 0, child = 1; child < heap.size(); child = 2 * root + 1) {
+                if (child + 1 < heap.size() && heap[child + 1] < heap[child]) ++child;
+                if (heap[root] <= heap[child]) break;
+                std::swap(heap[root], heap[child]);
+                root = child;
+            }
+        }
+    }
+    int kth_largest = heap[0];
+    (void)kth_largest;
+}
+
+void camel_to_snake_case() {
+    std::string camel = "parseHttpResponseHeader";
+    std::string snake;
+    for (std::size_t i = 0; i < camel.size(); ++i) {
+        char c = camel[i];
+        if (c >= 'A' && c <= 'Z') {
+            if (i > 0) snake.push_back('_');
+            snake.push_back(static_cast<char>(c + 32));
+        } else {
+            snake.push_back(c);
+        }
+    }
+    std::size_t underscores = 0;
+    for (char c : snake) if (c == '_') ++underscores;
+    (void)underscores;
+}
+
+void longest_palindromic_subsequence_dp() {
+    std::string s = "bbbab";
+    const std::size_t n = s.size();
+    std::vector<std::vector<int>> dp(n, std::vector<int>(n, 0));
+    for (std::size_t i = 0; i < n; ++i) dp[i][i] = 1;
+    for (std::size_t len = 2; len <= n; ++len) {
+        for (std::size_t i = 0; i + len <= n; ++i) {
+            std::size_t j = i + len - 1;
+            if (s[i] == s[j]) dp[i][j] = (len == 2 ? 0 : dp[i + 1][j - 1]) + 2;
+            else dp[i][j] = dp[i + 1][j] > dp[i][j - 1] ? dp[i + 1][j] : dp[i][j - 1];
+        }
+    }
+    int lps = dp[0][n - 1];
+    (void)lps;
+}
+
+}
