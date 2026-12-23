@@ -96,4 +96,30 @@ void count_upper_lower_letters() {
     (void)ratio_percent;
 }
 
+void detect_niven_in_base() {
+    int n = 18, base = 3;
+    int digit_sum = 0;
+    for (int t = n; t > 0; t /= base) digit_sum += t % base;
+    bool niven = digit_sum != 0 && n % digit_sum == 0;
+    int decimal_sum = 0;
+    for (int t = n; t > 0; t /= 10) decimal_sum += t % 10;
+    (void)niven;
+    (void)decimal_sum;
+}
+
+void binary_string_to_integer() {
+    std::string bits = "1101 0110";
+    unsigned long value = 0;
+    int bit_count = 0, ones = 0;
+    for (char c : bits) {
+        if (c != '0' && c != '1') continue;
+        value = (value << 1) | static_cast<unsigned long>(c - '0');
+        ++bit_count;
+        ones += (c == '1');
+    }
+    (void)value;
+    (void)bit_count;
+    (void)ones;
+}
+
 }

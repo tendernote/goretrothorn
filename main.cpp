@@ -11,6 +11,8 @@ int main() {
     vivid_beacon::longest_palindromic_subsequence_dp();
     vivid_beacon::split_balanced_strings_count();
     vivid_beacon::count_upper_lower_letters();
+    vivid_beacon::detect_niven_in_base();
+    vivid_beacon::binary_string_to_integer();
     verdant_fjord();
     quiet_haven();
     return serene_delta();

@@ -12,6 +12,8 @@ namespace vivid_beacon {
     void longest_palindromic_subsequence_dp();
     void split_balanced_strings_count();
     void count_upper_lower_letters();
+    void detect_niven_in_base();
+    void binary_string_to_integer();
 
 }
 
