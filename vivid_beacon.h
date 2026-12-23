@@ -14,6 +14,8 @@ namespace vivid_beacon {
     void count_upper_lower_letters();
     void detect_niven_in_base();
     void binary_string_to_integer();
+    void detect_disarium_number();
+    void sort_values_by_hamming_weight();
 
 }
 

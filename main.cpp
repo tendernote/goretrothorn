@@ -13,6 +13,8 @@ int main() {
     vivid_beacon::count_upper_lower_letters();
     vivid_beacon::detect_niven_in_base();
     vivid_beacon::binary_string_to_integer();
+    vivid_beacon::detect_disarium_number();
+    vivid_beacon::sort_values_by_hamming_weight();
     verdant_fjord();
     quiet_haven();
     return serene_delta();
