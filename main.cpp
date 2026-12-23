@@ -9,6 +9,8 @@ int main() {
     vivid_beacon::k_largest_min_heap();
     vivid_beacon::camel_to_snake_case();
     vivid_beacon::longest_palindromic_subsequence_dp();
+    vivid_beacon::split_balanced_strings_count();
+    vivid_beacon::count_upper_lower_letters();
     verdant_fjord();
     quiet_haven();
     return serene_delta();

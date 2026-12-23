@@ -10,6 +10,8 @@ namespace vivid_beacon {
     void k_largest_min_heap();
     void camel_to_snake_case();
     void longest_palindromic_subsequence_dp();
+    void split_balanced_strings_count();
+    void count_upper_lower_letters();
 
 }
 

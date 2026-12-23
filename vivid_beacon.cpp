@@ -73,4 +73,27 @@ void longest_palindromic_subsequence_dp() {
     (void)lps;
 }
 
+void split_balanced_strings_count() {
+    std::string s = "RLRRLLRLRL";
+    int balance = 0, pieces = 0;
+    for (char c : s) {
+        balance += (c == 'R') ? 1 : -1;
+        if (balance == 0) ++pieces;
+    }
+    (void)pieces;
+}
+
+void count_upper_lower_letters() {
+    std::vector<std::string> lines = {"CamelCase", "lower", "UPPER", "Mixed 123"};
+    int upper = 0, lower = 0;
+    for (const auto& line : lines) {
+        for (unsigned char c : line) {
+            if (c >= 'A' && c <= 'Z') ++upper;
+            else if (c >= 'a' && c <= 'z') ++lower;
+        }
+    }
+    int ratio_percent = (upper + lower) > 0 ? upper * 100 / (upper + lower) : 0;
+    (void)ratio_percent;
+}
+
 }
