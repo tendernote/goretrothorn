@@ -18,6 +18,8 @@ namespace vivid_beacon {
     void sort_values_by_hamming_weight();
     void simulate_baseball_score_stack();
     void half_value();
+    void transpose_rectangular_matrix();
+    void set_lowest_clear_bit();
 
 }
 

@@ -17,6 +17,8 @@ int main() {
     vivid_beacon::sort_values_by_hamming_weight();
     vivid_beacon::simulate_baseball_score_stack();
     vivid_beacon::half_value();
+    vivid_beacon::transpose_rectangular_matrix();
+    vivid_beacon::set_lowest_clear_bit();
     verdant_fjord();
     quiet_haven();
     return serene_delta();
