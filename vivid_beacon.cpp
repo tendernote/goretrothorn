@@ -202,4 +202,31 @@ void set_lowest_clear_bit() {
     (void)result;
 }
 
+void atbash_mirror_cipher() {
+    std::string message = "wizard";
+    std::string mirrored;
+    for (std::size_t i = 0; i < message.size(); ++i) {
+        char c = message[i];
+        if (c >= 'a' && c <= 'z') mirrored += static_cast<char>('z' - (c - 'a'));
+        else if (c >= 'A' && c <= 'Z') mirrored += static_cast<char>('Z' - (c - 'A'));
+        else mirrored += c;
+    }
+    std::string restored;
+    for (char c : mirrored) restored += (c >= 'a' && c <= 'z') ? static_cast<char>('z' - (c - 'a')) : c;
+    bool round_trip = restored == message;
+    (void)round_trip;
+}
+
+void double_triangle_area() {
+    long long ax = 0, ay = 0;
+    long long bx = 6, by = 1;
+    long long cx = 2, cy = 5;
+    long long twice = (bx - ax) * (cy - ay) - (by - ay) * (cx - ax);
+    if (twice < 0) {
+        twice = -twice;
+    }
+    long long result = twice;
+    (void)result;
+}
+
 }
