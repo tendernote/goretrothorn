@@ -16,6 +16,8 @@ namespace vivid_beacon {
     void binary_string_to_integer();
     void detect_disarium_number();
     void sort_values_by_hamming_weight();
+    void simulate_baseball_score_stack();
+    void half_value();
 
 }
 

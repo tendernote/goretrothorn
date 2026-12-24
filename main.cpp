@@ -15,6 +15,8 @@ int main() {
     vivid_beacon::binary_string_to_integer();
     vivid_beacon::detect_disarium_number();
     vivid_beacon::sort_values_by_hamming_weight();
+    vivid_beacon::simulate_baseball_score_stack();
+    vivid_beacon::half_value();
     verdant_fjord();
     quiet_haven();
     return serene_delta();

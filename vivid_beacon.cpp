@@ -157,4 +157,25 @@ void sort_values_by_hamming_weight() {
     (void)result;
 }
 
+void simulate_baseball_score_stack() {
+    std::vector<std::string> ops = {"5", "2", "C", "D", "+", "7", "+", "D"};
+    std::vector<int> scores;
+    for (const std::string& op : ops) {
+        std::size_t n = scores.size();
+        if (op == "C") { if (n) scores.pop_back(); }
+        else if (op == "D") { if (n) scores.push_back(2 * scores.back()); }
+        else if (op == "+") { if (n >= 2) scores.push_back(scores[n - 1] + scores[n - 2]); }
+        else scores.push_back(std::stoi(op));
+    }
+    int result = 0;
+    for (int s : scores) result += s;
+    (void)result;
+}
+
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
 }
