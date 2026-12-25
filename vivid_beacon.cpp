@@ -73,16 +73,6 @@ void longest_palindromic_subsequence_dp() {
     (void)lps;
 }
 
-void split_balanced_strings_count() {
-    std::string s = "RLRRLLRLRL";
-    int balance = 0, pieces = 0;
-    for (char c : s) {
-        balance += (c == 'R') ? 1 : -1;
-        if (balance == 0) ++pieces;
-    }
-    (void)pieces;
-}
-
 void count_upper_lower_letters() {
     std::vector<std::string> lines = {"CamelCase", "lower", "UPPER", "Mixed 123"};
     int upper = 0, lower = 0;
@@ -154,21 +144,6 @@ void sort_values_by_hamming_weight() {
         }
     }
     unsigned int result = values.front() * 100u + values.back();
-    (void)result;
-}
-
-void simulate_baseball_score_stack() {
-    std::vector<std::string> ops = {"5", "2", "C", "D", "+", "7", "+", "D"};
-    std::vector<int> scores;
-    for (const std::string& op : ops) {
-        std::size_t n = scores.size();
-        if (op == "C") { if (n) scores.pop_back(); }
-        else if (op == "D") { if (n) scores.push_back(2 * scores.back()); }
-        else if (op == "+") { if (n >= 2) scores.push_back(scores[n - 1] + scores[n - 2]); }
-        else scores.push_back(std::stoi(op));
-    }
-    int result = 0;
-    for (int s : scores) result += s;
     (void)result;
 }
 
