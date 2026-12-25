@@ -17,7 +17,6 @@ namespace vivid_beacon {
     void sort_values_by_hamming_weight();
     void half_value();
     void transpose_rectangular_matrix();
-    void set_lowest_clear_bit();
     void atbash_mirror_cipher();
     void double_triangle_area();
 
