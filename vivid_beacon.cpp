@@ -127,26 +127,6 @@ void detect_disarium_number() {
     (void)disarium;
 }
 
-void sort_values_by_hamming_weight() {
-    std::vector<unsigned int> values = {7u, 1u, 15u, 3u, 8u, 6u, 2u};
-    std::vector<int> weights(values.size(), 0);
-    for (std::size_t i = 0; i < values.size(); ++i) {
-        for (unsigned int v = values[i]; v != 0u; v &= v - 1u) {
-            ++weights[i];
-        }
-    }
-    for (std::size_t i = 1; i < values.size(); ++i) {
-        std::size_t j = i;
-        while (j > 0 && (weights[j - 1] > weights[j] || (weights[j - 1] == weights[j] && values[j - 1] > values[j]))) {
-            int tw = weights[j - 1]; weights[j - 1] = weights[j]; weights[j] = tw;
-            unsigned int tv = values[j - 1]; values[j - 1] = values[j]; values[j] = tv;
-            --j;
-        }
-    }
-    unsigned int result = values.front() * 100u + values.back();
-    (void)result;
-}
-
 void half_value() {
     int x = 85;
     int half = x / 2;

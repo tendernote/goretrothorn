@@ -13,7 +13,6 @@ int main() {
     vivid_beacon::detect_niven_in_base();
     vivid_beacon::binary_string_to_integer();
     vivid_beacon::detect_disarium_number();
-    vivid_beacon::sort_values_by_hamming_weight();
     vivid_beacon::half_value();
     vivid_beacon::transpose_rectangular_matrix();
     vivid_beacon::atbash_mirror_cipher();

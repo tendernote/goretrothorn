@@ -14,7 +14,6 @@ namespace vivid_beacon {
     void detect_niven_in_base();
     void binary_string_to_integer();
     void detect_disarium_number();
-    void sort_values_by_hamming_weight();
     void half_value();
     void transpose_rectangular_matrix();
     void atbash_mirror_cipher();
